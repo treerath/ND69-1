@@ -1,7 +1,6 @@
 # ND69-1
-KMUTT Non-Degree 2026 Module 1
 
-# KMUTT ND69 — ND01: Embedded & Hardware (สรุปเนื้อหา Week 01 – Week 05)
+# KMUTT Non-Degree 2026 Module 1 : Embedded & Hardware (สรุปเนื้อหา Week 01 – Week 05)
 
 > เอกสารสรุปองค์ความรู้ ประเด็นสำคัญ และผลการลงมือปฏิบัติ ตั้งแต่ระดับสถาปัตยกรรมชิป `ESP32-S3R8` บนบอร์ด `ES3C28P`, โครงสร้างหน่วยความจำ, ชุดเครื่องมือ `ESP-IDF`, ระบบปฏิบัติการ `FreeRTOS` ไปจนถึงการทดสอบเฟิร์มแวร์จริง
 
